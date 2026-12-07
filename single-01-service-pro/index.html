@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Plumbing Co. | Plumber in Greenville, SC</title>
+  <meta name="description" content="Sample Plumbing Co. is a local plumber serving Greenville, SC and the Upstate. Call for repairs, installs and honest estimates.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample Plumbing Co. | Plumber in Greenville, SC">
+  <meta property="og:description" content="Local plumber serving Greenville, SC and the Upstate.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <img id="logo" class="brand-logo" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Sample Plumbing Co.</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-small" data-href="business.phoneHref" href="tel:+18645550100">
+        <span data-text="business.phone">(864) 555-0100</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline"></p>
+          <h1 data-text="hero.headline">Plumbing done right, the first time.</h1>
+          <p class="lead" data-text="hero.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" id="cta-primary" href="#contact"></a>
+            <a class="btn btn-outline" id="cta-secondary" href="#services"></a>
+          </div>
+        </div>
+        <img id="hero-image" class="hero-image" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-text="servicesHeading">What we do</h2>
+        <ul class="cards" id="services-list"></ul>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container narrow">
+        <h2 data-text="about.heading">About us</h2>
+        <div id="about-body"></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <h2 data-text="reviewsHeading">What neighbors say</h2>
+        <div class="cards" id="reviews-list"></div>
+      </div>
+    </section>
+
+    <section id="area" class="section section-alt">
+      <div class="container narrow">
+        <h2 data-text="areaHeading">Where we work</h2>
+        <ul class="chips" id="area-list"></ul>
+        <h3>Hours</h3>
+        <dl class="hours" id="hours-list"></dl>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2 data-text="contact.heading">Get a free estimate</h2>
+        <p data-text="contact.intro"></p>
+
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="f-email">Email (optional)</label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+
+          <label for="f-service">What do you need?</label>
+          <select id="f-service" name="service"></select>
+
+          <label for="f-message">Tell us a little about it</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <button class="btn" type="submit">Send request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span id="footer-address"></span></p>
+      <p>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+        <a id="footer-email" href="#"></a>
+      </p>
+      <p class="small"><span id="footer-license"></span> &copy; <span id="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="call-bar" data-href="business.phoneHref" href="tel:+18645550100">Call <span data-text="business.phone">(864) 555-0100</span></a>
+</body>
+</html>
