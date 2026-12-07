@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Sample Company | Greenville, SC</title>
+  <meta name="description" content="Contact Sample Company in Greenville, SC. Call, email or send a request.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Sample Company | Greenville, SC">
+  <meta property="og:description" content="Contact Sample Company in Greenville, SC. Call, email or send a request.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="contact" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-href="business.phoneHref" href="tel:+18645550100"><span data-text="business.phone">(864) 555-0100</span></a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="contact.heading">Contact us</h1>
+        <p class="lead" data-text="contact.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="f-email">Email (optional)</label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+
+          <label for="f-service">What do you need?</label>
+          <select id="f-service" name="service" data-options="services" data-options-key="title" data-options-extra="Something else"></select>
+
+          <label for="f-message">Tell us a little about it</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <label for="f-contact-pref">Best way to reach you</label>
+          <select id="f-contact-pref" name="contact-preference"><option>Phone call</option><option>Text</option><option>Email</option></select>
+
+          <button class="btn" type="submit">Send request</button>
+        </form>
+        </div>
+        <div class="card contact-card">
+          <h2 class="h3" data-text="visit.heading">Find us</h2>
+          <p><span data-text="business.addressLine"></span><br>
+            <a class="map-link" data-href="business.mapUrl" href="#" target="_blank" rel="noopener">Get directions</a></p>
+          <p><a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+            <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+          <h3>Hours</h3>
+          <dl class="hours" data-list="business.hours">
+            <template><dt data-field="days"></dt><dd data-field="time"></dd></template>
+          </dl>
+          <h3 data-hide-empty="business.serviceArea">Areas we serve</h3>
+          <ul class="chips" data-list="business.serviceArea"><template><li data-field="."></li></template></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-href="business.phoneHref" href="tel:+18645550100">Call <span data-text="business.phone">(864) 555-0100</span></a>
+</body>
+</html>

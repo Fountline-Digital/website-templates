@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample & Associates | Greenville, SC</title>
+  <meta name="description" content="Sample & Associates provides professional services to individuals and businesses in Greenville, SC. Book a consultation.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample & Associates | Greenville, SC">
+  <meta property="og:description" content="Sample & Associates provides professional services to individuals and businesses in Greenville, SC. Book a consultation.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="home" class="has-bar" data-ld>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="consult" href="contact.html">Book a consultation</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline" data-optional></p>
+          <h1 data-text="home.headline">Clear advice. Steady guidance.</h1>
+          <p class="lead" data-text="home.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" data-cta="consult" href="contact.html"></a>
+            <a class="btn btn-outline" data-cta="home.secondaryCta" href="services.html"></a>
+          </div>
+        </div>
+        <img class="hero-image" data-src="assets.heroImage" data-alt="assets.heroImageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section class="section-tight" data-hide-empty="credentials">
+      <div class="container">
+        <ul class="creds" data-list="credentials"><template><li data-field="."></li></template></ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-text="home.servicesHeading">How we help</h2>
+          <p data-text="home.servicesIntro" data-optional></p>
+        </div>
+        <ul class="cards cards-3" data-list="services">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="summary"></p><a class="card-link" data-field-href="link">Learn more</a></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 data-text="home.approachHeading">Our approach</h2>
+        <ol class="steps" data-list="home.approach">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="text"></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-text="home.whoHeading">Who we work with</h2>
+        <ul class="chips" data-list="home.clients"><template><li data-field="."></li></template></ul>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-alt" data-hide-empty="reviews">
+      <div class="container">
+        <h2 data-text="reviewsHeading">What clients say</h2>
+        <div class="cards cards-3" data-list="reviews">
+          <template>
+            <blockquote class="card">
+              <p data-field="quote"></p>
+              <footer>&mdash; <span data-field="name"></span><span class="town" data-field="town"></span></footer>
+            </blockquote>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container narrow">
+        <h2 data-text="ctaBand.heading"></h2>
+        <p class="muted" data-text="ctaBand.text" data-optional></p>
+        <div class="cta-row"><a class="btn" data-cta="ctaBand.primary" href="contact.html"></a><a class="btn btn-outline" data-cta="ctaBand.secondary" href="#"></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small"><span data-text="business.disclaimer" data-optional></span><br>&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="consult" href="contact.html">Book a consultation</a>
+</body>
+</html>

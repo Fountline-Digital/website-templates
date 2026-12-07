@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Builders | Remodeling and Construction in Greenville, SC</title>
+  <meta name="description" content="Sample Builders handles kitchens, baths, additions and outdoor living in the Upstate. See finished projects and request an estimate.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample Builders | Remodeling and Construction in Greenville, SC">
+  <meta property="og:description" content="Sample Builders handles kitchens, baths, additions and outdoor living in the Upstate. See finished projects and request an estimate.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="has-bar" data-ld>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Estimate</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-href="business.phoneHref" href="tel:+18645550100"><span data-text="business.phone">(864) 555-0100</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero hero-photo">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline" data-optional></p>
+          <h1 data-text="hero.headline">Built right. Built to last.</h1>
+          <p class="lead" data-text="hero.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" data-cta="hero.primaryCta" href="#contact"></a>
+            <a class="btn btn-outline" data-cta="hero.secondaryCta" href="#projects"></a>
+          </div>
+          <p class="muted small license-line" data-text="business.license" data-optional></p>
+        </div>
+        <img class="hero-image" data-src="assets.heroImage" data-alt="assets.heroImageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section class="section-tight" data-hide-empty="stats">
+      <div class="container">
+        <ul class="stats" data-list="stats">
+          <template><li><strong data-field="value"></strong><span data-field="label"></span></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-text="servicesHeading">What we build</h2>
+        <ul class="cards cards-3" data-list="services">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="text"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-text="projectsHeading">Recent projects</h2>
+          <p data-text="projectsNote" data-optional></p>
+        </div>
+        <ul class="projects" data-list="projects">
+          <template>
+            <li class="card project">
+              <img class="card-img" data-field-src="image" data-field-alt="imageAlt" alt="" width="800" height="600" loading="lazy">
+              <div>
+                <p class="eyebrow" data-field="type"></p>
+                <h3 data-field="title"></h3>
+                <p class="muted small" data-field="location"></p>
+                <p data-field="summary"></p>
+                <ul class="checks small" data-list-field="highlights"><template><li data-field="."></li></template></ul>
+              </div>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <h2 data-text="processHeading">How it works</h2>
+        <ol class="steps" data-list="process">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="text"></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2 data-text="about.heading">About us</h2>
+          <div data-list="about.paragraphs"><template><p data-field="."></p></template></div>
+        </div>
+        <div>
+          <h3 data-text="about.trustHeading">Why homeowners hire us</h3>
+          <ul class="checks" data-list="about.trust"><template><li data-field="."></li></template></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section" data-hide-empty="reviews">
+      <div class="container">
+        <h2 data-text="reviewsHeading">What clients say</h2>
+        <div class="cards cards-3" data-list="reviews">
+          <template>
+            <blockquote class="card">
+              <p data-field="quote"></p>
+              <footer>&mdash; <span data-field="name"></span><span class="town" data-field="town"></span></footer>
+            </blockquote>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2 data-text="contact.heading">Request an estimate</h2>
+          <p data-text="contact.intro"></p>
+          <h3 data-text="areaHeading">Where we work</h3>
+          <ul class="chips" data-list="business.serviceArea"><template><li data-field="."></li></template></ul>
+          <h3>Office hours</h3>
+          <dl class="hours" data-list="business.hours">
+            <template><dt data-field="days"></dt><dd data-field="time"></dd></template>
+          </dl>
+        </div>
+        <div>
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="estimate" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="estimate">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="f-email">Email (optional)</label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+
+          <label for="f-address">Project address or town</label>
+          <input id="f-address" name="project-address" type="text" autocomplete="street-address">
+
+          <label for="f-project-type">Type of project</label>
+          <select id="f-project-type" name="project-type" data-options="services" data-options-key="title" data-options-extra="Something else"></select>
+
+          <div class="form-row">
+            <div>
+              <label for="f-budget">Budget range</label>
+              <select id="f-budget" name="budget" data-options="contact.budgets"></select>
+            </div>
+            <div>
+              <label for="f-timeline">When do you want to start?</label>
+              <select id="f-timeline" name="timeline" data-options="contact.timelines"></select>
+            </div>
+          </div>
+
+          <label for="f-message">Describe the project</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <button class="btn" type="submit">Request estimate</button>
+        </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span></p>
+      <p>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a>
+      </p>
+      <p class="small"><span data-text="business.license"></span><br>&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-href="business.phoneHref" href="tel:+18645550100">Call <span data-text="business.phone">(864) 555-0100</span></a>
+</body>
+</html>

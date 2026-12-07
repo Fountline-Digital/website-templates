@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Salon | Hair Salon and Barber in Greenville, SC</title>
+  <meta name="description" content="Sample Salon offers cuts, color and grooming in Greenville, SC. See services and prices, meet the team and book online.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample Salon | Hair Salon and Barber in Greenville, SC">
+  <meta property="og:description" content="Sample Salon offers cuts, color and grooming in Greenville, SC. See services and prices, meet the team and book online.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="has-bar" data-ld>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#gallery">Work</a>
+        <a href="#visit">Visit</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="booking.cta" href="#">Book now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline" data-optional></p>
+          <h1 data-text="hero.headline">Look sharp. Feel like yourself.</h1>
+          <p class="lead" data-text="hero.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" data-cta="booking.cta" href="#"></a>
+            <a class="btn btn-outline" data-cta="hero.secondaryCta" href="#services"></a>
+          </div>
+          <p class="muted small walkins" data-text="booking.walkIns" data-optional></p>
+        </div>
+        <img class="hero-image" data-src="assets.heroImage" data-alt="assets.heroImageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-text="servicesHeading">Services and prices</h2>
+          <p data-text="servicesNote" data-optional></p>
+        </div>
+        <div class="service-groups" data-list="serviceGroups">
+          <template>
+            <div class="card">
+              <h3 data-field="name"></h3>
+              <ul class="price-list" data-list-field="items">
+                <template>
+                  <li>
+                    <div class="price-row"><span class="name" data-field="name"></span><span class="price" data-field="price"></span></div>
+                    <p class="desc"><span data-field="time"></span></p>
+                  </li>
+                </template>
+              </ul>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section section-alt" data-hide-empty="team">
+      <div class="container">
+        <h2 data-text="teamHeading">Meet the team</h2>
+        <ul class="cards cards-3" data-list="team">
+          <template>
+            <li class="card team-card">
+              <img class="card-img" data-field-src="photo" data-field-alt="photoAlt" alt="" width="600" height="600" loading="lazy">
+              <h3 data-field="name"></h3>
+              <p class="muted" data-field="role"></p>
+              <p data-field="bio"></p>
+              <a class="card-link" data-field-href="bookingUrl" data-optional>Book with me</a>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery" class="section" data-hide-empty="gallery">
+      <div class="container">
+        <h2 data-text="galleryHeading">Recent work</h2>
+        <ul class="gallery" data-list="gallery">
+          <template><li><figure><img data-field-src="src" data-field-alt="alt" alt="" width="600" height="600" loading="lazy"><figcaption data-field="caption"></figcaption></figure></li></template>
+        </ul>
+        <p class="social-line"><a data-href="social.instagram" href="#" data-optional target="_blank" rel="noopener">See more on Instagram</a></p>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-alt" data-hide-empty="reviews">
+      <div class="container">
+        <h2 data-text="reviewsHeading">What clients say</h2>
+        <div class="cards cards-3" data-list="reviews">
+          <template>
+            <blockquote class="card">
+              <p data-field="quote"></p>
+              <footer>&mdash; <span data-field="name"></span><span class="town" data-field="town"></span></footer>
+            </blockquote>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section id="policies" class="section" data-hide-empty="policies">
+      <div class="container narrow">
+        <h2 data-text="policiesHeading">Good to know</h2>
+        <div class="faq" data-list="policies">
+          <template><details><summary data-field="q"></summary><p data-field="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2 data-text="visit.heading">Visit us</h2>
+          <p><span data-text="business.addressLine"></span><br>
+            <a class="map-link" data-href="business.mapUrl" href="#" target="_blank" rel="noopener">Get directions</a></p>
+          <p class="muted" data-text="visit.parking" data-optional></p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <dl class="hours" data-list="business.hours">
+            <template><dt data-field="days"></dt><dd data-field="time"></dd></template>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2 data-text="contact.heading">Questions?</h2>
+        <p data-text="contact.intro"></p>
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-phone">Phone (optional)</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="f-topic">What is this about?</label>
+          <select id="f-topic" name="topic" data-options="contact.topics" data-options-extra="Something else"></select>
+
+          <label for="f-message">Your message</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span></p>
+      <p>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a>
+      </p>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="booking.cta" href="#">Book now</a>
+</body>
+</html>

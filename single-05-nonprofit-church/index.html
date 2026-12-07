@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Community Church | Greenville, SC</title>
+  <meta name="description" content="Sample Community Church in Greenville, SC. Gathering times, what to expect, ministries, events and ways to give.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample Community Church | Greenville, SC">
+  <meta property="og:description" content="Sample Community Church in Greenville, SC. Gathering times, what to expect, ministries, events and ways to give.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body class="has-bar" data-ld>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#times">Visit</a>
+        <a href="#about">About</a>
+        <a href="#programs">Ministries</a>
+        <a href="#events">Events</a>
+        <a href="#give">Give</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="give.cta" href="#give">Give</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline" data-optional></p>
+          <h1 data-text="hero.headline">You belong here.</h1>
+          <p class="lead" data-text="hero.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" data-cta="hero.primaryCta" href="#times"></a>
+            <a class="btn btn-outline" data-cta="hero.secondaryCta" href="#about"></a>
+          </div>
+        </div>
+        <img class="hero-image" data-src="assets.heroImage" data-alt="assets.heroImageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <p class="banner" data-text="announcement" data-hide-empty="announcement"></p>
+
+    <section id="times" class="section">
+      <div class="container split">
+        <div>
+          <h2 data-text="times.heading">Join us</h2>
+          <ul class="times" data-list="times.list">
+            <template><li class="card"><p class="day" data-field="day"></p><p class="time" data-field="time"></p><p class="muted small" data-field="name"></p></li></template>
+          </ul>
+          <p><span data-text="business.addressLine"></span><br>
+            <a class="map-link" data-href="business.mapUrl" href="#" target="_blank" rel="noopener">Get directions</a>
+            <a class="map-link stream-link" data-href="times.livestreamUrl" href="#" data-optional target="_blank" rel="noopener">Watch online</a></p>
+        </div>
+        <div>
+          <h3 data-text="times.expectHeading">What to expect</h3>
+          <div class="faq" data-list="times.expect">
+            <template><details><summary data-field="q"></summary><p data-field="a"></p></details></template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2 data-text="about.heading">Who we are</h2>
+          <p class="mission" data-text="about.mission" data-optional></p>
+          <div data-list="about.paragraphs"><template><p data-field="."></p></template></div>
+        </div>
+        <div>
+          <img class="hero-image" data-src="about.image" data-alt="about.imageAlt" alt="" width="800" height="600" hidden>
+          <h3 class="values-head" data-text="about.valuesHeading" data-hide-empty="about.values">What we believe</h3>
+          <ul class="checks" data-list="about.values"><template><li data-field="."></li></template></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="section">
+      <div class="container">
+        <h2 data-text="programsHeading">Ministries</h2>
+        <ul class="cards cards-3" data-list="programs">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted small" data-field="when"></p><p data-field="text"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="leaders" class="section section-alt" data-hide-empty="leaders">
+      <div class="container">
+        <h2 data-text="leadersHeading">Our team</h2>
+        <ul class="cards cards-4" data-list="leaders">
+          <template><li class="card leader"><img class="card-img" data-field-src="photo" data-field-alt="photoAlt" alt="" width="400" height="400" loading="lazy"><h3 data-field="name"></h3><p class="muted" data-field="role"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="events" class="section" data-hide-empty="events">
+      <div class="container narrow">
+        <h2 data-text="eventsHeading">Upcoming events</h2>
+        <ul class="events" data-list="events">
+          <template>
+            <li>
+              <p class="event-date" data-field="date"></p>
+              <div>
+                <h3 data-field="title"></h3>
+                <p class="muted small"><span data-field="time"></span> <span class="where" data-field="location"></span></p>
+                <p data-field="text"></p>
+                <a class="card-link" data-field-href="link" data-optional>Details and sign-up</a>
+              </div>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="give" class="section cta-band">
+      <div class="container narrow">
+        <h2 data-text="give.heading">Give</h2>
+        <p data-text="give.text"></p>
+        <div class="cta-row"><a class="btn" data-cta="give.cta" href="#"></a></div>
+        <p class="muted small give-note" data-text="give.note" data-optional></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2 data-text="contact.heading">Get in touch</h2>
+        <p data-text="contact.intro"></p>
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="contact" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="f-phone">Phone (optional)</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+
+          <label for="f-topic">How can we help?</label>
+          <select id="f-topic" name="topic" data-options="contact.topics" data-options-extra="Something else"></select>
+
+          <label for="f-message">Your message</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <label class="check"><input type="checkbox" name="private" value="yes"> Please keep this private (staff only)</label>
+
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span></p>
+      <p>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a>
+      </p>
+      <p class="small"><span data-text="business.legal" data-optional></span><br>&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="actionBar" href="#times">Plan a visit</a>
+</body>
+</html>
