@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Consultation | Sample & Associates | Greenville, SC</title>
+  <meta name="description" content="Book a consultation with Sample & Associates in Greenville, SC.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book a Consultation | Sample & Associates | Greenville, SC">
+  <meta property="og:description" content="Book a consultation with Sample & Associates in Greenville, SC.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="contact" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Our Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="consult" href="contact.html">Book a consultation</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="contact.heading">Book a consultation</h1>
+        <p class="lead" data-text="contact.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+        <!-- Netlify Forms: this form must stay in the HTML (not built by JavaScript) so Netlify detects it. -->
+        <form name="consultation" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="form">
+          <input type="hidden" name="form-name" value="consultation">
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="f-company">Company (optional)</label>
+          <input id="f-company" name="company" type="text" autocomplete="organization">
+
+          <label for="f-service">What can we help with?</label>
+          <select id="f-service" name="service" data-options="services" data-options-key="title" data-options-extra="Not sure yet"></select>
+
+          <label for="f-time">Best time to reach you</label>
+          <select id="f-time" name="best-time"><option>Morning</option><option>Midday</option><option>Afternoon</option><option>Any time</option></select>
+
+          <label for="f-message">Briefly, what is going on?</label>
+          <textarea id="f-message" name="message" rows="5" required></textarea>
+
+          <p class="hint" data-text="contact.disclaimer"></p>
+
+          <button class="btn" type="submit">Request consultation</button>
+        </form>
+        </div>
+        <div class="card contact-card">
+          <h2 class="h3" data-text="visit.heading">Office</h2>
+          <p><span data-text="business.addressLine"></span><br>
+            <a class="map-link" data-href="business.mapUrl" href="#" target="_blank" rel="noopener">Get directions</a></p>
+          <p><a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a><br>
+            <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+          <h3>Hours</h3>
+          <dl class="hours" data-list="business.hours">
+            <template><dt data-field="days"></dt><dd data-field="time"></dd></template>
+          </dl>
+          <p class="muted small appt" data-text="visit.note" data-optional></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small"><span data-text="business.disclaimer" data-optional></span><br>&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="consult" href="contact.html">Book a consultation</a>
+</body>
+</html>

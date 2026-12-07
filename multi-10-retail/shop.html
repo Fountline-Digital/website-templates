@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Sample Goods | Greenville, SC</title>
+  <meta name="description" content="Browse products in store at Sample Goods in Greenville, SC.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shop | Sample Goods | Greenville, SC">
+  <meta property="og:description" content="Browse products in store at Sample Goods in Greenville, SC.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="shop" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Visit and Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="shopCta" href="shop.html">Shop</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="shopPage.heading">Shop</h1>
+        <p class="lead" data-text="shopPage.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <nav class="jump" aria-label="Categories">
+          <ul class="chips" data-list="categories"><template><li><a data-field-href="anchor" data-field="name"></a></li></template></ul>
+        </nav>
+        <div data-list="categories">
+          <template>
+            <section class="cat-block" data-field-id="slug">
+              <h2 data-field="name"></h2>
+              <p class="muted" data-field="description"></p>
+              <ul class="products" data-list-field="products">
+                <template>
+                  <li class="card product">
+                    <img class="card-img" data-field-src="image" data-field-alt="imageAlt" alt="" width="600" height="600" loading="lazy">
+                    <p class="tag-line"><span class="tag" data-field="tag"></span></p>
+                    <h3 data-field="name"></h3>
+                    <p class="price" data-field="price"></p>
+                    <p class="muted small" data-field="description"></p>
+                    <a class="btn btn-small" data-field-href="link" data-field="cta" data-optional></a>
+                  </li>
+                </template>
+              </ul>
+            </section>
+          </template>
+        </div>
+        <div class="card notice">
+          <h2 class="h3" data-text="shopPage.noticeHeading">Don't see it?</h2>
+          <p class="muted" data-text="shopPage.noticeText"></p>
+          <div class="cta-row"><a class="btn" href="contact.html#ask">Ask about an item</a><a class="btn btn-outline" data-cta="shopPage.onlineCta" href="#"></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Visit and Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-href="business.mapUrl" href="contact.html" target="_blank" rel="noopener">Get directions</a>
+</body>
+</html>

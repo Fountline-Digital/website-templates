@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Company | Greenville, SC</title>
+  <meta name="description" content="Sample Company serves homes and businesses in Greenville, SC and the Upstate. See our services and get in touch.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sample Company | Greenville, SC">
+  <meta property="og:description" content="Sample Company serves homes and businesses in Greenville, SC and the Upstate. See our services and get in touch.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="home" class="has-bar" data-ld>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-href="business.phoneHref" href="tel:+18645550100"><span data-text="business.phone">(864) 555-0100</span></a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-text="business.tagline" data-optional></p>
+          <h1 data-text="home.headline">Local service you can count on.</h1>
+          <p class="lead" data-text="home.subheadline"></p>
+          <div class="cta-row">
+            <a class="btn" data-cta="home.primaryCta" href="contact.html"></a>
+            <a class="btn btn-outline" data-cta="home.secondaryCta" href="services.html"></a>
+          </div>
+        </div>
+        <img class="hero-image" data-src="assets.heroImage" data-alt="assets.heroImageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-text="home.servicesHeading">What we do</h2>
+          <p data-text="home.servicesIntro" data-optional></p>
+        </div>
+        <ul class="cards cards-3" data-list="services">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="summary"></p></li></template>
+        </ul>
+        <p class="more-link"><a href="services.html">All services and details</a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 data-text="home.whyHeading">Why people choose us</h2>
+        <ul class="cards cards-4" data-list="home.why">
+          <template><li class="card"><h3 data-field="title"></h3><p class="muted" data-field="text"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reviews" class="section" data-hide-empty="reviews">
+      <div class="container">
+        <h2 data-text="reviewsHeading">What customers say</h2>
+        <div class="cards cards-3" data-list="reviews">
+          <template>
+            <blockquote class="card">
+              <p data-field="quote"></p>
+              <footer>&mdash; <span data-field="name"></span><span class="town" data-field="town"></span></footer>
+            </blockquote>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container narrow">
+        <h2 data-text="ctaBand.heading"></h2>
+        <p class="muted" data-text="ctaBand.text" data-optional></p>
+        <div class="cta-row"><a class="btn" data-cta="ctaBand.primary" href="contact.html"></a><a class="btn btn-outline" data-cta="ctaBand.secondary" href="#"></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-href="business.phoneHref" href="tel:+18645550100">Call <span data-text="business.phone">(864) 555-0100</span></a>
+</body>
+</html>

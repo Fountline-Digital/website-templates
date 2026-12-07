@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Placeholder image">
+  <rect width="800" height="600" fill="#1c1c1c"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#C0C0C0" stroke-width="3" stroke-dasharray="14 10"/>
+  <path d="M300 380 l70-90 55 65 40-45 75 70z" fill="#3a3a3a"/>
+  <circle cx="470" cy="250" r="26" fill="#3a3a3a"/>
+  <text x="400" y="470" fill="#C0C0C0" font-family="Montserrat, Arial, sans-serif" font-size="30" font-weight="600" text-anchor="middle">Replace with your photo</text>
+</svg>

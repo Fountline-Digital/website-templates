@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing | Sample Fitness | Greenville, SC</title>
+  <meta name="description" content="Memberships, class packs and the intro offer at Sample Fitness in Greenville, SC.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pricing | Sample Fitness | Greenville, SC">
+  <meta property="og:description" content="Memberships, class packs and the intro offer at Sample Fitness in Greenville, SC.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="pricing" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="trial" href="contact.html">Free class</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="pricingPage.heading">Pricing</h1>
+        <p class="lead" data-text="pricingPage.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="intro-offer card" data-hide-empty="intro.offer">
+          <div><p class="eyebrow" data-text="intro.heading">New here?</p><p class="offer" data-text="intro.offer"></p></div>
+          <a class="btn" data-cta="trial" href="contact.html"></a>
+        </div>
+        <ul class="plans" data-list="plans">
+          <template>
+            <li class="card plan">
+              <p class="eyebrow" data-field="badge"></p>
+              <h3 data-field="name"></h3>
+              <p class="plan-price"><span data-field="price"></span> <span class="per" data-field="per"></span></p>
+              <p class="muted" data-field="description"></p>
+              <ul class="checks" data-list-field="features"><template><li data-field="."></li></template></ul>
+              <a class="btn" data-field-href="link" data-field="cta" data-optional></a>
+            </li>
+          </template>
+        </ul>
+        <p class="muted small fine" data-text="pricingPage.fineprint" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-hide-empty="pricingFaq">
+      <div class="container narrow">
+        <h2 data-text="pricingPage.faqHeading">Membership questions</h2>
+        <div class="faq" data-list="pricingFaq">
+          <template><details><summary data-field="q"></summary><p data-field="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="coaches.html">Coaches</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="trial" href="contact.html">Try a free class</a>
+</body>
+</html>

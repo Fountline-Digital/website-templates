@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Story | Sample Kitchen | Greenville, SC</title>
+  <meta name="description" content="The story and people behind Sample Kitchen in Greenville, SC.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Our Story | Sample Kitchen | Greenville, SC">
+  <meta property="og:description" content="The story and people behind Sample Kitchen in Greenville, SC.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="about" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Private Events</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="reserve" href="visit.html">Reserve</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="about.heading">Our story</h1>
+        <p class="lead" data-text="about.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div data-list="about.paragraphs"><template><p data-field="."></p></template></div>
+        <img class="hero-image" data-src="about.image" data-alt="about.imageAlt" alt="" width="800" height="600" hidden>
+      </div>
+    </section>
+
+    <section class="section section-alt" data-hide-empty="people">
+      <div class="container">
+        <h2 data-text="peopleHeading">In the kitchen</h2>
+        <ul class="cards cards-3" data-list="people">
+          <template><li class="card person"><img class="card-img" data-field-src="photo" data-field-alt="photoAlt" alt="" width="400" height="400" loading="lazy"><h3 data-field="name"></h3><p class="eyebrow" data-field="role"></p><p class="muted" data-field="bio"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" data-hide-empty="gallery">
+      <div class="container">
+        <h2 data-text="galleryHeading">Photos</h2>
+        <ul class="gallery" data-list="gallery">
+          <template><li><figure><img data-field-src="src" data-field-alt="alt" alt="" width="600" height="600" loading="lazy"><figcaption data-field="caption"></figcaption></figure></li></template>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Private Events</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="reserve" href="visit.html">Reserve a table</a>
+</body>
+</html>

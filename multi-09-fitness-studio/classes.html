@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classes and Schedule | Sample Fitness | Greenville, SC</title>
+  <meta name="description" content="Class types and the weekly schedule at Sample Fitness in Greenville, SC.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Social previews (Facebook, iMessage, etc.) do not run JavaScript, so update these 4 tags by hand too. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Classes and Schedule | Sample Fitness | Greenville, SC">
+  <meta property="og:description" content="Class types and the weekly schedule at Sample Fitness in Greenville, SC.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body data-page="classes" class="has-bar">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <img class="brand-logo" data-src="assets.logo" data-alt="assets.logoAlt" alt="" hidden>
+        <span class="brand-name" data-text="business.name">Business Name</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="classes.html">Classes</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-small" data-cta="trial" href="contact.html">Free class</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-text="classesPage.heading">Classes and schedule</h1>
+        <p class="lead" data-text="classesPage.intro" data-optional></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-text="classesPage.scheduleHeading">Weekly schedule</h2>
+        <p class="muted small" data-text="classesPage.scheduleNote" data-optional></p>
+        <div class="schedule" data-list="schedule">
+          <template>
+            <section class="card day">
+              <h3 data-field="day"></h3>
+              <ul class="day-list" data-list-field="classes">
+                <template><li><span class="time" data-field="time"></span><span class="cls"><strong data-field="name"></strong><span class="muted small" data-field="coach"></span></span></li></template>
+              </ul>
+            </section>
+          </template>
+        </div>
+        <div class="cta-row sched-cta"><a class="btn" data-cta="booking" href="#"></a></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 data-text="classesPage.typesHeading">Class types</h2>
+        <ul class="cards cards-3" data-list="classes">
+          <template><li class="card"><h3 data-field="name"></h3><p class="muted small"><span data-field="length"></span> <span class="level" data-field="level"></span></p><p data-field="description"></p></li></template>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong data-text="business.name"></strong><br><span data-text="business.addressLine"></span><br>
+        <a data-href="business.phoneHref" href="#"><span data-text="business.phone"></span></a> &middot;
+        <a data-href="business.emailHref" href="#"><span data-text="business.email"></span></a></p>
+      <ul class="footer-links" aria-label="Footer">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="coaches.html">Coaches</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p class="small">&copy; <span data-text="year"></span> <span data-text="business.name"></span></p>
+    </div>
+  </footer>
+
+  <a class="action-bar" data-cta="trial" href="contact.html">Try a free class</a>
+</body>
+</html>
