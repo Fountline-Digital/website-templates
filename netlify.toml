@@ -1,0 +1,23 @@
+# Live demo site for all templates (e.g. demos.fountlinedigital.com).
+# Netlify: New site from this repo, base directory empty, no build command, publish directory "."
+[build]
+  publish = "."
+  command = ""
+
+# Demos should not compete with real client sites in Google.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Keep the template docs off the demo site.
+[[redirects]]
+  from = "/README.md"
+  to = "/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/*/README.md"
+  to = "/"
+  status = 301
+  force = true
