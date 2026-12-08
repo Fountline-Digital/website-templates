@@ -32,3 +32,8 @@ Ten dependency-free website templates (5 single-page, 5 multi-page) in plain HTM
 - Mobile first, one H1, labeled form fields, visible keyboard focus, alt text from config.
 - Placeholder content must be obviously placeholder. No fake reviews that look real, and no made-up facts.
 - Each folder ships with `README.md` covering setup, what to edit, and the launch checklist.
+
+## Live demos and downloads
+
+- **Demos:** this repo deploys as one Netlify site (see `netlify.toml`): root `index.html` is a gallery and each folder is a live demo, e.g. `https://demos.fountlinedigital.com/single-02-restaurant-cafe/`. Demos are `noindex`. Their forms are live too, so set the Netlify form notification to an address that can ignore test submissions.
+- **Downloads:** buyers get zips from the GitHub release (`v1.0.0`): one `<folder>.zip` per template plus `all-templates.zip`. fountlinedigital.com/templates verifies the Stripe payment and hands out a short-lived link. When a template changes, publish a new release and update `TEMPLATES_RELEASE_TAG` on the site.
